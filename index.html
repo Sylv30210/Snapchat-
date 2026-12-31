@@ -83,7 +83,7 @@ function updatePromoTimer(){
  document.getElementById('promoSeconds').textContent=String(seconds).padStart(2,'0');
 }
 updatePromoTimer();const promoInterval=setInterval(updatePromoTimer,1000);
-document.getElementById('promoClose').addEventListener('click',()=>{promoPopup.style.display='none';clearInterval(promoInterval)});
+document.getElementById('promoClose').addEventListener('click',()=>{subscribeSound.currentTime=0;subscribeSound.play().catch(()=>{});promoPopup.style.display='none';clearInterval(promoInterval)});
 
 back.style.visibility='hidden';
 </script></body></html>
